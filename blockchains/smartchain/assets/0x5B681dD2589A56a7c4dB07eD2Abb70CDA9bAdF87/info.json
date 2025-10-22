@@ -1,0 +1,11 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "website": "https://example.com",
+  "description": "USDT is a stablecoin pegged to the US Dollar. It maintains a 1:1 value with USD and is widely used for trading, payments, and transfers across crypto exchanges.",
+  "explorer": "https://bscscan.com/token/0xАДРЕС_ТОКЕНА",
+  "type": "BEP20",
+  "decimals": 18,
+  "status": "active",
+  "id": "0x5b681dd2589a56a7c4db07ed2abb70cda9badf87"
+}
